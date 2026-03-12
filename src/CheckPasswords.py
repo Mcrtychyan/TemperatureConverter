@@ -7,7 +7,7 @@ class CheckPasswords:
         if len(password) < 8:
             raise ValueError("Минимум 8 символов")
         if "qwerty" in password.lower() or "123456" in password:
-            raise ValueError("Запрещенный пароль")
+            raise ValueError("Запрещенный парооль")
 
         score = 0
         if len(password) >= 12: score += 1
