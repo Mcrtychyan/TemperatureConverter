@@ -19,7 +19,7 @@ def test_celsius_to_fahrenheit_100_returns_212(converter):
 
 
 def test_celsius_to_fahrenheit_negative_40_returns_negative_40(converter):
-    result = converter.celsius_to_fahrenheit(-40)  # ✅ -40
+    result = converter.celsius_to_fahrenheit(-40)
     assert result == -40
 
 
